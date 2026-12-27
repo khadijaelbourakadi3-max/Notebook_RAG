@@ -32,9 +32,6 @@ L’application s’ouvre sur http://localhost:8501.
 5. **Quiz** : cliquez sur **Générer le quiz**.
 6. **Graphe** : importez un document court avec l’option du graphe cochée, dans un nouveau carnet.
 
-## Problèmes fréquents
-- **Erreur 429** : quota gratuit atteint. Attendez, puis réessayez.
-- **Erreur 503 sur Springer** : le site ne répond pas. Réessayez plus tard ou importez un PDF.
 
 ## Limites
 - Les PDF scannés ne sont pas lus.
